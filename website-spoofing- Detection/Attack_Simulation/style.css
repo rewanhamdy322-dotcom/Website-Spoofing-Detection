@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI Webfont", -apple-system, "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+  
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle at 15% 15%, rgba(255, 189, 169, 0.507) 0%, transparent 45%),
+        radial-gradient(circle at 25% 75%, rgba(172, 224, 248, 0.466) 0%, transparent 50%),
+        radial-gradient(circle at 80% 25%, rgba(182, 238, 205, 0.534) 0%, transparent 50%),
+        radial-gradient(circle at 85% 85%, rgba(250, 248, 134, 0.445) 0%, transparent 50%),
+        url("background.jpg") center/cover no-repeat;
+}
+
+
+.login-box {
+    background: white;
+    width: 440px;
+    min-height: 340px;
+    padding: 44px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 25px;
+}
+
+ .logo-grid {
+    display: grid;
+    grid-template-columns: 11px 11px;
+    grid-template-rows: 11px 11px;
+    gap: 2px;
+}
+
+ 
+.logo-grid span:nth-child(1) {
+    background: #e45b36;
+}
+
+.logo-grid span:nth-child(2) {
+    background: #7fba00;
+}
+
+.logo-grid span:nth-child(3) {
+    background: #00a4ef;
+}
+
+.logo-grid span:nth-child(4) {
+    background: #ffb900;
+} 
+
+.logo-name {
+    font-size: 19px;
+    color: #666;
+    font-family: "Segoe UI Webfont", -apple-system, "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+
+    
+}
+
+
+
+h2 {
+    font-size: 1.5rem; 
+    line-height: 1.75rem;
+    font-weight: 580;
+    font-family: "Segoe UI", "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+    margin-bottom: 30px;
+}
+
+input{
+   width: 100%;
+    border: none;
+    border-bottom: 1px solid #777;
+    outline: none;
+    padding: 5px 2px 10px;
+    font-size: 15px;
+    margin-bottom: 19px;
+}
+
+
+p {
+    font-size: 0.8125rem;
+    font-family: "Segoe UI Webfont", -apple-system, "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+    margin-bottom: 20px;
+}
+.btn {
+    padding:0 ;
+    overflow: hidden;
+}
+
+.btn-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 108px;
+  height: 36px;
+  padding: 0 18px;
+  background-color: #0067b8;
+  color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 0;
+
+  font-size: 16px;
+  font-weight: 490;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #005da6;
+  cursor: pointer;
+}
+
+.btn a{
+    color: white;
+    text-decoration: none;
+    font-size: 0.90rem;
+}
+.btn-link {
+    color: #0067b8;
+    text-decoration: none;
+    font-size: 0.90rem;
+}
+@media (max-width: 500px) {
+    .login-box {
+        width: 90%;
+        padding: 30px;
+    }
+}
+
+
+/* newpage3 */
+
